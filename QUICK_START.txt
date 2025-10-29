@@ -1,0 +1,63 @@
+====================================================================
+CATERING & EVENTS SALES JOB FINDER - QUICK START
+For your sister - Greater LA, OC, Ventura, Riverside, San Bernardino
+====================================================================
+
+FIRST TIME SETUP (do this once):
+1. Open Terminal
+2. Type: cd ~/job_scraper
+3. Type: python3 -m venv venv
+4. Type: source venv/bin/activate
+5. Type: pip install -r requirements.txt
+
+EVERY TIME YOU WANT TO SEARCH FOR JOBS:
+Option A (Easy):
+   - Double-click "run_job_search.sh"
+
+Option B (Terminal):
+   1. Open Terminal
+   2. Type: cd ~/job_scraper
+   3. Type: ./run_job_search.sh
+
+WHAT YOU GET:
+- A CSV file with 135+ entries including:
+  * 50+ Direct Career Pages (check for open positions)
+  * Pre-built Search Links (click to see hundreds of current jobs)
+  * Some actual LinkedIn job postings
+- Each file is timestamped so you can track what's new
+- Organized in Excel/Google Sheets format
+
+HOW TO USE THE CSV:
+1. "Direct Career Page" entries = Visit to check for openings
+2. "Search Link" entries = Click to search Indeed/LinkedIn/Glassdoor
+3. "LinkedIn" entries = Actual job postings with apply links
+
+WHAT IT SEARCHES:
+✓ Job boards: Indeed, LinkedIn, Glassdoor, jobs.art (arts/cultural)
+✓ Major events: LA28 Olympics, FIFA World Cup 2026, On Location
+✓ Stadiums/Arenas: SoFi, Dodger Stadium, Rose Bowl, Crypto.com Arena, Honda Center
+✓ Luxury hotels: Four Seasons, Ritz-Carlton, Peninsula, Beverly Hills Hotel
+✓ Resorts: Montage, Terranea, Langham Huntington
+✓ Cultural venues: Skirball, Getty, LACMA, Natural History Museum, The Broad
+✓ Entertainment: Hollywood Bowl, Greek Theatre, The Forum, YouTube Theater
+✓ Event production: Wolfgang Puck, Patina, 24 Carrots, Bite Catering, Levy
+✓ Theme parks: Disneyland, Universal Studios, Knott's Berry Farm
+✓ Unique venues: Queen Mary, LA Zoo, Descanso Gardens, Santa Anita Park
+✓ All catering, events, banquet, conference, hospitality sales roles
+
+LOCATIONS COVERED:
+✓ Los Angeles County
+✓ Orange County
+✓ Ventura County
+✓ Riverside County
+✓ San Bernardino County
+
+TIPS:
+- Run it every 2-3 days to catch new postings
+- The "notes" column is blank for you to add comments
+- Premium hotel career pages are always included (most reliable)
+- Some job sites limit automated searches - this is normal
+
+Need help? Check README.md for full details.
+
+Good luck! 🎉
